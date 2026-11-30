@@ -62,3 +62,7 @@ Round 6 - link in bio:
 - /links: Instagram link-in-bio page (quiz featured, WhatsApp, calculator, strength program, guide). noindex, not in sitemap.
 - Use in Instagram bio: https://papafit.co.il/links?utm_source=instagram&utm_medium=bio
 - Tracking: WhatsApp clicks as papafit_generate_lead (button_location links_whatsapp); other buttons as papafit_links_click
+
+Round 7 - share images:
+- Old images/og-image.jpg (outdated + grey band) replaced on all pages by images/share/papafit-home-he.jpg / papafit-home-ru.jpg
+- Tool pages get their own share image (quiz he/ru, calculator he/ru, strength); guide keeps guide-share.jpg
